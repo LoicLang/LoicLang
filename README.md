@@ -1,61 +1,24 @@
-# Hi, I'm Loïc 👋
+# Hi, I’m Loïc Lang
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-</p>
+I’m an automation engineer based near Strasbourg. I spent four years helping teams in France, Sweden and the US get automated warehouses running. Today I work on AI adoption in banking.
 
-I build applied-AI products around a simple question:
+One of the tools I worked on was supposed to direct technicians to the nearest fault. The data behind it was unreliable. Getting that fixed mattered more than another training session. I still think about that experience when someone tells me a team is slow to adopt a new tool.
 
-> If AI existed from day one, would we still do it this way?
+I like working with the people who use a system, finding out where it gets in their way and trying a change with them. At home, I’m often the first person to run into the problem.
 
-Most of the time, the answer is no — and that's what I like exploring: using AI to rethink a real need from the ground up, instead of bolting it onto the old way.
+## A project I use at home
 
-What I genuinely love is the loop: **understand the real need → hack and build → break it → rebuild it better.** Then again.
+**[Fuel · What happens when dinner changes?](./fuel/)**
 
-## 🛠️ What I'm building
+I wanted a shared shopping list and a meal plan that could survive a change of plans. I built Fuel with AI coding tools and connected it to assistants through MCP. I’ve shared the TypeScript code that records a meal, five runnable tests and the reasoning behind keeping an estimated portion visible.
 
-* **[scopegraph](https://github.com/LoicLang/scopegraph)**
-  An ecosystem-aware scoping assistant: describe a project idea and it finds the existing context in a curated knowledge graph — systems, past decisions, inherited constraints — then shows the links, challenges the need, and generates a grounded scoping dossier. The LLM proposes; a deterministic runtime decides.
-  
-* **[FitMAS](https://github.com/LoicLang/fitMAS)**
-  An autonomous coaching staff for real-life consistency — built around fatigue, missed sessions and setbacks, not a perfect plan. The LLM proposes, a deterministic verifier holds authority, and the coach reaches out on its own. Live as my daily dogfood.
+## Other things I’ve explored
 
-* **[TaupIA](https://github.com/LoicLang/TaupIA)**
-  An AI oral-exam examiner for French *prépa* maths. It challenges a student's reasoning and guides with questions like a real examiner — it never hands over the answer.
+- [Scopegraph](https://github.com/LoicLang/scopegraph) · What constraints and earlier decisions should we surface before scoping a project?
+- [Use Case Assistant](https://github.com/LoicLang/use-case-assistant) · What questions turn a vague request for AI into a problem a team can assess?
+- [TaupIA](https://github.com/LoicLang/TaupIA) · Can an oral maths examiner help a student explain their reasoning without giving away the answer?
+- [FitMAS](https://github.com/LoicLang/fitMAS) · How should a training plan respond when someone misses a session?
 
-* **[use-case-assistant](https://github.com/LoicLang/use-case-assistant)**
-  Turns a vague business AI idea into a structured, usable intake form — challenging unclear needs and asking for missing context before jumping to a solution.
+I also keep [notes on AI coding agents in regulated environments](https://github.com/LoicLang/agentic-sdlc-notes). I use Claude Code and Codex to build personal projects, and I’m interested in how teams can review what those tools produce.
 
-## 🤖 How I think about agentic IDEs
-
-> Agentic context must be designed, not improvised.
-
-I'm a heavy daily user of both **Claude Code** and **Codex** — I live in these tools, alternating between them constantly on real work. So this comes from practice, not theory.
-
-I don't see agentic IDEs as better autocomplete — I see them as a new delivery layer that needs governance. And it isn't abstract for me: I work on AI adoption inside a regulated bank, where quality, security, auditability, and review are non-negotiable. The real question isn't whether agents can generate code; it's how they fit into a serious SDLC without becoming an uncontrolled source of truth.
-
-It's not just about dropping an agent into the existing process — the process itself is up for redesign (if AI were there from day one, we wouldn't deliver software the same way). The deeper blocker, though, is making the enterprise *legible* to an agent: the business domain, the information system, the internal frameworks — mostly scattered, undocumented, legacy knowledge. Turning that into a designed source of truth an agent can boot from is, to me, where the real leverage is.
-
-I don't claim answers; I'm immersed in the problem, daily — and some of my projects are where I test these ideas in the open, where **state — not prose — is the proof**.
-
-[Read the full note: agentic IDEs in a regulated SDLC →](https://github.com/LoicLang/agentic-sdlc-notes)
-
-## 🐍 Watch the code grow
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LoicLang/LoicLang/output/snake-dark.svg" alt="Contribution snake" />
-</p>
-
-## 📫 Let's talk
-
-I'm exploring applied-AI roles close to real problems, real users, and real products — especially around education, coaching, and enterprise AI workflows.
-
-<p align="center">
-  <a href="https://github.com/LoicLang"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/loïc-lang-323178138"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:loiclang67@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-lang-323178138/) · [Email](mailto:loiclang67@gmail.com)
