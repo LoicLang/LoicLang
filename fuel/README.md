@@ -1,8 +1,25 @@
 # Fuel · What happens when dinner changes?
 
-I built Fuel because I kept planning one dinner and eating another. Moving a planned meal to tomorrow was easy in a conversation. Keeping the shopping list, the plan and the record of what I actually ate in sync was the part I kept having to do myself.
+“We’re having wraps instead. Move tonight’s curry to tomorrow.”
 
-At home we can cook one meal, shop together and still want different portions. I wanted to be able to tell an assistant “move dinner to tomorrow, I made a wrap instead” without having to reconstruct the whole week. That is the problem behind Fuel, a personal project I build with AI coding tools and use myself.
+It sounds simple until you ask what should change. Moving a meal on a calendar doesn’t mean I ate it. The curry ingredients still belong on the shopping list, and two people sharing the wraps may want to log different portions.
+
+I built Fuel for those small decisions. We can plan and shop together at home while keeping an individual record of what each of us actually ate.
+
+## Why give my assistant tools?
+
+A lot of apps start by asking where to put AI. I wanted to turn the question around. **If people already have a personal assistant they trust, what does that assistant need from the app?**
+
+Mine already has context about my training, preferences and schedule. Asking me to explain it all over again inside a nutrition app would make the product harder to use. I want to keep the conversation wherever that context already lives and give the assistant a few reliable ways to act.
+
+Fuel has two ways in.
+
+- **For people**, a screen is often the quickest way to check a week of meals, correct a quantity or tick items off a shopping list.
+- **For assistants**, tools exposed through the Model Context Protocol (MCP) let an authorised assistant read a plan and propose changes. For an edit like moving dinner, I can review the proposed change before confirming it.
+
+Both use the same underlying records and rules. If I change dinner in a conversation, I want to see that change when I open the app. If I correct a portion by hand, the assistant should be able to read the correction next time.
+
+I still see a place for AI inside the app when it makes a particular task easier, like interpreting a meal photo. I just don’t need every app to become another personal assistant.
 
 ## The decision I wanted to get right
 
