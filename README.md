@@ -8,7 +8,7 @@ I like working with the people who use a system, finding out where it gets in th
 
 ## A project I use at home
 
-**[Fuel · What happens when dinner changes?](./fuel/)**
+**[Fuel · What happens when dinner changes?](https://github.com/LoicLang/LoicLang/tree/main/fuel)**
 
 I wanted a shared shopping list and a meal plan that could survive a change of plans. I built Fuel with AI coding tools and connected it to assistants through MCP. I’ve shared the TypeScript code that records a meal, five runnable tests and the reasoning behind keeping an estimated portion visible.
 
