@@ -6,11 +6,21 @@ One of the tools I worked on was supposed to direct technicians to the nearest f
 
 I like working with the people who use a system, finding out where it gets in their way and trying a change with them. At home, I’m often the first person to run into the problem.
 
-## A project I use at home
+## Fuel · What if the app came to your assistant?
 
-**[Fuel · What happens when dinner changes?](https://github.com/LoicLang/LoicLang/tree/main/fuel)**
+My personal assistant already knows how I train, what I like to eat and what I planned for the week. I didn’t want to teach all of that to another chatbot just to move dinner to tomorrow.
 
-I wanted a shared shopping list and a meal plan that could survive a change of plans. I built Fuel with AI coding tools and connected it to assistants through MCP. I’ve shared the TypeScript code that records a meal, five runnable tests and the reasoning behind keeping an estimated portion visible.
+That’s why I built [Fuel](https://github.com/LoicLang/LoicLang/tree/main/fuel). I can talk to the assistant I already use, then open the app to check the plan or edit the shopping list myself. Both work with the same records. The assistant brings context. Fuel gives it specific tools through MCP and gives me a way to see and correct the result.
+
+I’ve shared [a small piece of the code](https://github.com/LoicLang/LoicLang/tree/main/fuel#try-one-decision-in-isolation) and five tests. They show how Fuel keeps a portion marked as an estimate and preserves a meal when a food label changes later.
+
+## Mathoria · Can understanding a problem bring a place back to life?
+
+When I tutor maths, I’m interested in the moment a student can explain why something works. I want to turn that moment into something you can see and hear in a game.
+
+Imagine a dry valley. You work out how to divide a stream between two channels, explain your reasoning, and water starts moving through the village again. My idea for an AI companion, the Cartographer, is that she can ask a question that helps you spot what you missed while leaving the discovery to you.
+
+Mathoria is a private experiment. An earlier prototype explored reasoning with the Cartographer. I’m now testing a small 3D scene in Godot. My first question is whether the world feels inviting enough to come back to. Bringing the maths and the companion into that world comes later.
 
 ## Other things I’ve explored
 
