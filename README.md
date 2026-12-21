@@ -1,34 +1,41 @@
-# Hi, I’m Loïc Lang
+# Hi, I’m Loïc 👋
 
-I’m an automation engineer based near Strasbourg. I spent four years helping teams in France, Sweden and the US get automated warehouses running. Today I work on AI adoption in banking.
+I’m an automation engineer near Strasbourg. I spent four years getting automated warehouses up and running in France, Sweden and the US. These days I work on AI adoption in banking.
 
-One of the tools I worked on was supposed to direct technicians to the nearest fault. The data behind it was unreliable. Getting that fixed mattered more than another training session. I still think about that experience when someone tells me a team is slow to adopt a new tool.
+What I’m proudest of is seeing a site get a little better every week until the customer’s team felt ready to run it without us.
 
-I like working with the people who use a system, finding out where it gets in their way and trying a change with them. At home, I’m often the first person to run into the problem.
+I still think about a watch that was supposed to guide technicians to the nearest fault. The data was unreliable. Once we got that fixed, shift managers started using it to organise the work too. These days, when someone mentions an adoption problem, I want to see what the person wearing the watch sees.
 
-## Fuel · What if the app came to your assistant?
+## What I build in my own time
 
-My personal assistant already knows how I train, what I like to eat and what I planned for the week. I didn’t want to teach all of that to another chatbot just to move dinner to tomorrow.
+**[Scopegraph](https://github.com/LoicLang/scopegraph) · What did we decide three years ago that changes this project today?**
 
-That’s why I built [Fuel](https://github.com/LoicLang/LoicLang/tree/main/fuel). I can talk to the assistant I already use, then open the app to check the plan or edit the shopping list myself. Both work with the same records. The assistant brings context. Fuel gives it specific tools through MCP and gives me a way to see and correct the result.
+Describe a project at a fictional bank and Scopegraph flags decisions and systems that might affect it. I wanted to be able to ask the AI “Where did you get that from?” and check the source myself.
 
-I’ve shared [a small piece of the code](https://github.com/LoicLang/LoicLang/tree/main/fuel#try-one-decision-in-isolation) and five tests. They show how Fuel keeps a portion marked as an estimate and preserves a meal when a food label changes later.
+**[Fuel](https://github.com/LoicLang/LoicLang/tree/main/fuel) · We’re having wraps instead. Move the curry to tomorrow.**
 
-## Mathoria · Can understanding a problem bring a place back to life?
+My assistant already knows how I train and what I like to eat. I gave it tools through MCP to update my meal plan. I still like ticking groceries off myself, so the app and the assistant share the same records. [Here’s the part I’ve made public](https://github.com/LoicLang/LoicLang/tree/main/fuel#try-one-decision-in-isolation).
 
-When I tutor maths, I’m interested in the moment a student can explain why something works. I want to turn that moment into something you can see and hear in a game.
+**[FitMAS](https://github.com/LoicLang/fitMAS) · What happens to Monday’s training plan on Tuesday?**
 
-Imagine a dry valley. You work out how to divide a stream between two channels, explain your reasoning, and water starts moving through the village again. My idea for an AI companion, the Cartographer, is that she can ask a question that helps you spot what you missed while leaving the discovery to you.
+I built a running coach to see if I could say “I missed Tuesday and I’m travelling Thursday” and get back a week I could actually follow.
 
-Mathoria is a private experiment. An earlier prototype explored reasoning with the Cartographer. I’m now testing a small 3D scene in Godot. My first question is whether the world feels inviting enough to come back to. Bringing the maths and the companion into that world comes later.
+**Mathoria · A maths game I’m working on**
 
-## Other things I’ve explored
+I tutor maths. My favourite part is when the student starts explaining the solution to me. I’d love to turn that moment into a game. Work out how to split a stream between two channels and watch water flow through a dry village again.
 
-- [Scopegraph](https://github.com/LoicLang/scopegraph) · What constraints and earlier decisions should we surface before scoping a project?
-- [Use Case Assistant](https://github.com/LoicLang/use-case-assistant) · What questions turn a vague request for AI into a problem a team can assess?
-- [TaupIA](https://github.com/LoicLang/TaupIA) · Can an oral maths examiner help a student explain their reasoning without giving away the answer?
-- [FitMAS](https://github.com/LoicLang/fitMAS) · How should a training plan respond when someone misses a session?
+An early prototype explored how the Cartographer, an AI companion, could help with a well-timed question. Now I’m building a small 3D scene in Godot. Would I come back just to explore it? That’s what I want to get right first. This one’s still private.
 
-I also keep [notes on AI coding agents in regulated environments](https://github.com/LoicLang/agentic-sdlc-notes). I use Claude Code and Codex to build personal projects, and I’m interested in how teams can review what those tools produce.
+## Three things I’ve learnt along the way
+
+- **Scopegraph.** In [one experiment](https://github.com/LoicLang/scopegraph/blob/main/docs/known-limits.md), precision went from 13% to 53%, but recall fell from 95% to 76%. I’d want to see what got filtered out before signing off on a project.
+- **Fuel.** Moving dinner to tomorrow doesn’t mean I ate it today. That tiny distinction is why the plan and the food diary are separate, even when I talk about both in the same message.
+- **FitMAS.** In [one test](https://github.com/LoicLang/fitMAS/blob/main/scripts/v0_eval/probe_injury_after_commit.py), the coach acknowledged an injury and left a hard session in the plan. The AI grading the reply gave it full marks. Checking the actual schedule caught the mistake.
+
+## A few more experiments
+
+- [Use Case Assistant](https://github.com/LoicLang/use-case-assistant) helps turn a rough idea into a project brief.
+- [TaupIA](https://github.com/LoicLang/TaupIA) explores how to give a maths student a useful hint.
+- I use Claude Code and Codex and keep [notes on reviewing the work of coding agents](https://github.com/LoicLang/agentic-sdlc-notes).
 
 [LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-lang-323178138/) · [Email](mailto:loiclang67@gmail.com)
