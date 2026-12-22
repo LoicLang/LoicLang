@@ -1,30 +1,42 @@
 # Hi, I’m Loïc 👋
 
-I’m obsessed with what AI makes possible. Almost every project here started with something that annoyed me at work or at home and a question I couldn’t shake.
+I’m obsessed with applied AI. I work on AI adoption in banking, tutor maths and spend a ridiculous amount of my free time building things I want to use. There’s a question I can’t seem to leave at work.
 
 > **If AI existed from day one, would we still do it this way?**
 
-I’ll happily spend a weekend building something to save myself five minutes on a Tuesday. Half the fun is finding out how far I can push a new model. The other half is getting to Tuesday and realising I’ve actually changed how I do something.
+## I think most of us will have an AI assistant that knows us incredibly well
 
-Take dinner. My AI assistant already knows how I train, what I like to eat and what we’ve planned for the week. Why would I start over with a chatbot inside a nutrition app?
+For me, that’s already ChatGPT. It knows why I’m lifting weights, why I still want to be good at climbing, what I like to eat and how much time I have to cook. I want that same assistant to be my nutrition coach.
 
-So I built **[Fuel](https://github.com/LoicLang/LoicLang/tree/main/fuel)** the other way around. I gave my assistant tools through MCP. Now I can say *“We had wraps instead. Move the curry to tomorrow”*, review the change and get on with my evening. At the supermarket, I still want a list I can tick off with one thumb. Both use the same data.
+So I built **[Fuel](https://github.com/LoicLang/LoicLang/tree/main/fuel)** to give my assistant hands. Through MCP, it can work with me on a meal plan and update it with my approval. At home, we can plan dinners and shop together while each keeping our own food diary.
 
-## What else could work differently?
+What fascinates me is what that means for software. If I can bring an assistant that already knows me to any app, **what should the app itself become?**
 
-**How much better could a project’s first meeting be if everyone knew what happened three years ago?**  
-I work on AI adoption in banking. I’m fascinated by how much useful context lives in the heads of people you haven’t met yet. In [Scopegraph](https://github.com/LoicLang/scopegraph), I use data from a fictional bank to explore this. An AI agent traces a project idea through a knowledge graph, challenges assumptions and points you to the decisions behind its objections. [Use Case Assistant](https://github.com/LoicLang/use-case-assistant) tackles the earlier question of what someone actually needs.
+## What if every student could get the kind of attention I give in a private maths lesson?
 
-**Could an AI tutor learn when to say less?**  
-I tutor maths. My favourite moment is when a student starts explaining the solution to me. [TaupIA](https://github.com/LoicLang/TaupIA) is my attempt to give students that experience while practising for oral exams on their own. I’m exploring the same idea in *Mathoria*, a game I’m building in private. I want a kid to figure out ratios because there’s a village downstream that needs water.
+When I tutor, two students can write down exactly the same wrong answer and need completely different conversations. I think AI could make that kind of individual attention available to millions of students. I’m exploring it from two angles.
 
-**Can I trust an AI coach when my week falls apart?**  
-I built [FitMAS](https://github.com/LoicLang/fitMAS) to adapt a running plan around missed sessions, travel and fatigue. In [one test](https://github.com/LoicLang/fitMAS/blob/main/scripts/v0_eval/probe_injury_after_commit.py), the coach acknowledged an injury. The model grading its reply gave it full marks. The hard session was still on the calendar. That’s why I check the schedule itself.
+- **[TaupIA](https://github.com/LoicLang/TaupIA)** starts with the French *khôlle*, an oral exam where you have to defend your reasoning. The AI reads a student’s work, probes a shaky step and adapts the next question. I want students to have someone to practise with whenever they need it.
+- **Mathoria** starts with curiosity. Imagine trying to get water flowing through a village again. Could an AI companion pick up on how you’re thinking and help you discover the maths behind the puzzle? I’m building an early prototype in private.
+
+## I want an AI coach to notice when I go quiet
+
+With [FitMAS](https://github.com/LoicLang/fitMAS), I’m exploring the part of coaching that happens between sessions. If my runs keep getting shorter, when should my coach check in? What should it ask before changing the plan?
+
+I also learned how easy it is to fool yourself testing this stuff. In [one test](https://github.com/LoicLang/fitMAS/blob/main/scripts/v0_eval/probe_injury_after_commit.py), the coach acknowledged an injury and the AI grading its reply gave it full marks. The hard session was still on the calendar.
+
+Even sim racing got me thinking about coaching. I tried to find out [how much of my driving you could reconstruct from a PS5 recording alone](https://github.com/LoicLang/acc-telemetry).
+
+## What if everyone at work had access to the knowledge of the person who’s been there for 15 years?
+
+That’s the ambition behind [Scopegraph](https://github.com/LoicLang/scopegraph). Using a fictional bank, I’m testing whether an agent can spot the old decision that changes a new project and show you exactly where it found it. [Use Case Assistant](https://github.com/LoicLang/use-case-assistant) starts one step earlier, helping the person doing the work figure out what’s worth changing with AI.
 
 ## Why I want to work at the frontier of applied AI
 
-I use **Claude Code and Codex** every day. Whenever a new model comes out, I’m itching to try it on something the last one struggled with. If it works, I want to know what I can now build for someone that I couldn’t build a month ago.
+I build with **Claude Code and Codex** every day. It’s changed how quickly I can go from “this is driving me mad” to trying a different way of doing it. It’s also made me [rethink how teams build software](https://github.com/LoicLang/agentic-sdlc-notes).
 
-I want to work alongside the people pushing those models forward and the people who’ll use them on a Tuesday. I want to be there when someone tries what we built, gets halfway through and says, “Hang on, why do I still have to do this bit?”
+The first thing I want to try with a new model is the thing I gave up on with the last one. Sometimes it works. Suddenly an idea I’d put aside is worth a weekend again.
 
-[My notes on coding agents in banking](https://github.com/LoicLang/agentic-sdlc-notes) · [LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-lang-323178138/) · [Email](mailto:loiclang67@gmail.com)
+I want to spend my career in that gap between what a model just became capable of and what people can actually do with it.
+
+[LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-lang-323178138/) · [Email](mailto:loiclang67@gmail.com)
