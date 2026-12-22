@@ -1,27 +1,26 @@
-# Fuel · What happens when dinner changes?
+# Fuel · Giving my AI assistant the tools to be my nutrition coach
 
-“We’re having wraps instead. Move tonight’s curry to tomorrow.”
+My bet is that most of us will have a personal AI assistant that knows us incredibly well. Mine happens to be ChatGPT. Yours might be a different agent entirely.
 
-It sounds simple until you ask what should change. Moving a meal on a calendar doesn’t mean I ate it. The curry ingredients still belong on the shopping list, and two people sharing the wraps may want to log different portions.
+When I talk to mine about nutrition, we already have months of context to draw on. It knows I want to get stronger in the gym and still move well on a climbing wall. It knows what I’ll actually cook after work. And it knows I share meals with someone whose goals are different from mine.
 
-I built Fuel for those small decisions. We can plan and shop together at home while keeping an individual record of what each of us actually ate.
+**I already knew who I wanted as my nutrition coach. I built Fuel to give it hands.**
 
-## Why give my assistant tools?
+## What coaching looks like in a shared kitchen
 
-A lot of apps start by asking where to put AI. I wanted to turn the question around. **If people already have a personal assistant they trust, what does that assistant need from the app?**
+Say I ask my assistant to plan a week around four gym sessions and two climbing days. The interesting part is figuring out how to make that work with the dinners we both enjoy, the evenings we get home late and the food we already have.
 
-Mine already has context about my training, preferences and schedule. Asking me to explain it all over again inside a nutrition app would make the product harder to use. I want to keep the conversation wherever that context already lives and give the assistant a few reliable ways to act.
+I want that conversation to carry over into the kitchen. We should be able to open the same plan, shop from one list and sit down to the same dinner. Each of us can log our own portion. Next time I ask my coach how the week went, we can look at what I actually ate.
 
-Fuel has two ways in.
+## What belongs in Fuel?
 
-- **For people**, a screen is often the quickest way to check a week of meals, correct a quantity or tick items off a shopping list.
-- **For assistants**, tools exposed through the Model Context Protocol (MCP) let an authorised assistant read a plan and propose changes. For an edit like moving dinner, I can review the proposed change before confirming it.
+The assistant brings the personal context and the conversation. Fuel gives us a shared place to manage meals, individual food diaries and tools an authorised agent can use through the Model Context Protocol (MCP).
 
-Both use the same underlying records and rules. If I change dinner in a conversation, I want to see that change when I open the app. If I correct a portion by hand, the assistant should be able to read the correction next time.
+For example, the assistant can read my plan and propose an update. I review the change before confirming it. I can also edit the plan directly in the app. Both routes use the same records, so I can switch between a conversation and a screen whenever it makes sense.
 
-I still see a place for AI inside the app when it makes a particular task easier, like interpreting a meal photo. I just don’t need every app to become another personal assistant.
+That division of labour is the idea I’m testing with Fuel. If people bring their own AI assistant, how much more useful could an app become by giving that assistant the right tools?
 
-## The decision I wanted to get right
+## What can my coach trust about a meal I logged?
 
 An assistant can help identify what I ate. It may also be wrong about how much was on the plate. A number with two decimal places can make a rough guess look surprisingly convincing.
 
